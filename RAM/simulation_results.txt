@@ -1,0 +1,61 @@
+================================================
+16 x 8 RAM SIMULATION RESULTS
+================================================
+
+WRITE OPERATIONS
+================================================
+
+Address    Data Written    Result
+----------------------------------
+0          A5              PASS
+1          3C              PASS
+2          7E              PASS
+3          19              PASS
+4          D2              PASS
+5          4B              PASS
+6          F0              PASS
+7          86              PASS
+
+
+READ OPERATIONS
+================================================
+
+Address    Expected    Actual    Result
+----------------------------------------
+0          A5          A5        PASS
+1          3C          3C        PASS
+2          7E          7E        PASS
+3          19          19        PASS
+4          D2          D2        PASS
+5          4B          4B        PASS
+6          F0          F0        PASS
+7          86          86        PASS
+
+
+OVERWRITE TEST
+================================================
+
+Address    Old Data    New Data    Result
+------------------------------------------
+0          A5         55          PASS
+
+
+READ AFTER OVERWRITE
+================================================
+
+Address    Expected    Actual    Result
+----------------------------------------
+0          55          55        PASS
+
+
+================================================
+FINAL RESULT
+================================================
+
+ALL TEST CASES PASSED
+
+Write Tests: 9
+Read Tests: 9
+Failed Tests: 0
+
+================================================
